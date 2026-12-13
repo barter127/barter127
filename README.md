@@ -45,11 +45,7 @@
 
 - 🎓 Student of **University of Staffordshire**
 
-- 🌱 I’m currently learning **DirectX 11**
-
 - 🎮 My favourite game is **Cyberpunk 2077**
-
-- 📫 How to reach me **heathercarter2006@outlook.com**
 
 <h2 align="left">Connect with me:</h2>
 <p align="left">
